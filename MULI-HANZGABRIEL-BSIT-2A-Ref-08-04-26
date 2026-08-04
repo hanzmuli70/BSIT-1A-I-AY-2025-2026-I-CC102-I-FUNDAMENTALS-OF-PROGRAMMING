@@ -1,0 +1,41 @@
+Python 3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+class Profile:
+    name = str("hanz");
+    place = str("floridablanca");
+    age = str(19);
+    color = str("black");
+    print("I am " + name + " i am " + age + " years old from " + place + " and my fav color is " + color + ".")
+
+I am hanz i am 19 years old from floridablanca and my fav color is black.
+
+class Profile:
+    name = input("enter your name:");
+    place = input("enter your place:");
+    age = input("enter your age:");
+    color = input("enter your favorite color:");
+    print("I am " + name + " i am " + age + " years old from " + place + " and my fav color is " + color + ".")
+
+    
+enter your name:hanz
+enter your place:florida
+enter your age:19
+enter your favorite color:black
+I am hanz i am 19 years old from florida and my fav color is black.
+
+name = str("hanz gabriel muli");
+print (name)
+hanz gabriel muli
+weight = int ("65");
+
+weight - int ("65");
+0
+weight = int ("65");
+print(weight)
+65
+happy = bool ("true");
+print(happy)
+True
+measurement = float ("24.5");
+print(measurement)
+24.5
